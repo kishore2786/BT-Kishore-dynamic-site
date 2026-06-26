@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — BT Kishore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+ 
+   <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<div class="bg-orbs">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+  <div class="orb orb4"></div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-dot"></div>
+  <a href="#hero" class="active">Home</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Work</a>
+  <a href="#experience">XP</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- COLOR SWITCHER -->
+<div class="color-switcher">
+  <div class="cs-btn active" style="background: linear-gradient(135deg,#7b2ff7,#f72f7b)" data-theme="purple" title="Purple / Pink"></div>
+  <div class="cs-btn" style="background: linear-gradient(135deg,#00c6ff,#0072ff)" data-theme="blue" title="Ocean Blue"></div>
+  <div class="cs-btn" style="background: linear-gradient(135deg,#f7971e,#ffd200)" data-theme="golden" title="Golden"></div>
+  <div class="cs-btn" style="background: linear-gradient(135deg,#11998e,#38ef7d)" data-theme="emerald" title="Emerald"></div>
+</div>
+
+<div class="wrapper">
+
+  <!-- HERO -->
+  <section id="hero">
+
+    <!-- LEFT: PHOTO -->
+    <div class="photo-card">
+      <div class="photo-frame" id="photoFrame">
+        <div class="photo-placeholder" id="photoPlaceholder" >
+          <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        
+        </div>
+        <img id="photoImg" style="display:none"/>
+      </div>
+      <input type="file" id="photo-input" accept="image/*"/>
+      <label for="photo-input" class="upload-label"></label>
+
+      <div class="mini-card">
+        <div class="label">Location</div>
+        <div class="value">Erode, TamilNadu</div>
+      </div>
+      <div class="mini-card">
+        <div class="label">Availability</div>
+        <div class="value" style="color:#9afce9">Open to Work ✦</div>
+      </div>
+
+      <div class="social-links">
+        <a class="social-btn" href="https://github.com/kishore2786">GitHub</a>
+        <a class="social-btn" href="https://www.linkedin.com/in/kishore-m-2898682a6?utm_source=share_via&utm_content=profile&utm_medium=member_ios">LinkedIn</a>
+        <a class="social-btn" href="#">Dribbble</a>
+        <a class="social-btn" href="#">Resume ↓</a>
+
+      </div>
+    </div>
+
+    <!-- RIGHT: INTRO -->
+    <div class="hero-right">
+      <div class="hero-intro">
+        <div class="eyebrow">Full-Stack Developer & Designer</div>
+        <h1>Hi, I'm <span class="gradient-name">BT Kishore</span></h1>
+        <div class="role-line">I build fast, beautiful, human-centred digital products.</div>
+        <p class="bio">
+           I craft pixel-perfect interfaces
+          backed by solid, scalable code. I thrive in cross-functional teams and have shipped products
+          used by millions globally — from zero-to-one startups to Fortune 500 companies.
+        </p>
+      </div>
+
+      <div class="stats-row reveal">
+        <div class="stat-pill">
+          <div class="stat-num">2+</div>
+          <div class="stat-label">Years Exp.</div>
+        </div>
+        <div class="stat-pill">
+          <div class="stat-num">40+</div>
+          <div class="stat-label">Projects</div>
+        </div>
+        <div class="stat-pill">
+          <div class="stat-num">18</div>
+          <div class="stat-label">Clients</div>
+        </div>
+        <div class="stat-pill">
+          <div class="stat-num">99%</div>
+          <div class="stat-label">Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="reveal">
+    <div class="section-title">Skills & Technologies</div>
+    <div class="skills-grid">
+      <span class="skill-chip purple">React</span>
+      <span class="skill-chip purple">TypeScript</span>
+      <span class="skill-chip purple">Next.js</span>
+      <span class="skill-chip purple">Node.js</span>
+      <span class="skill-chip pink">Figma</span>
+      <span class="skill-chip pink">UI/UX Design</span>
+      <span class="skill-chip pink">Motion Design</span>
+      <span class="skill-chip teal">Python</span>
+      <span class="skill-chip teal">PostgreSQL</span>
+      <span class="skill-chip teal">GraphQL</span>
+      <span class="skill-chip teal">REST APIs</span>
+      <span class="skill-chip amber">AWS</span>
+      <span class="skill-chip amber">Docker</span>
+      <span class="skill-chip amber">CI/CD</span>
+      <span class="skill-chip amber">Kubernetes</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="reveal">
+    <div class="section-title">Featured Work</div>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(123,47,247,.2)">🚀</div>
+        <h3>NovaDash</h3>
+        <p>Real-time analytics platform processing 10M+ events/day. Custom D3 visualisations, sub-100ms query latency.</p>
+        <div class="project-tags">
+          <span class="project-tag">React</span>
+          <span class="project-tag">D3.js</span>
+          <span class="project-tag">Kafka</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(247,47,123,.2)">🎨</div>
+        <h3>Palette AI</h3>
+        <p>Generative design tool that creates brand identities using AI. 50k+ beta users in the first month.</p>
+        <div class="project-tags">
+          <span class="project-tag">Next.js</span>
+          <span class="project-tag">OpenAI</span>
+          <span class="project-tag">Figma API</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(47,247,198,.15)">📦</div>
+        <h3>StackFlow</h3>
+        <p>Developer collaboration platform with AI code review, live pair-programming, and CI/CD integrations.</p>
+        <div class="project-tags">
+          <span class="project-tag">TypeScript</span>
+          <span class="project-tag">WebRTC</span>
+          <span class="project-tag">Go</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(247,168,47,.15)">🛒</div>
+        <h3>CartSync</h3>
+        <p>Headless e-commerce engine serving 200+ brands. 3× faster page loads than legacy Shopify themes.</p>
+        <div class="project-tags">
+          <span class="project-tag">Next.js</span>
+          <span class="project-tag">Shopify</span>
+          <span class="project-tag">Edge</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(123,47,247,.2)">🧠</div>
+        <h3>MindMap Pro</h3>
+        <p>Infinite canvas brainstorming tool with real-time collaboration for distributed teams. 98% Lighthouse score.</p>
+        <div class="project-tags">
+          <span class="project-tag">Canvas API</span>
+          <span class="project-tag">CRDTs</span>
+          <span class="project-tag">Rust</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(247,47,123,.2)">📱</div>
+        <h3>PulseHealth</h3>
+        <p>Mobile-first health tracking app with wearable sync, AI coaching, and HIPAA-compliant data storage.</p>
+        <div class="project-tags">
+          <span class="project-tag">React Native</span>
+          <span class="project-tag">HealthKit</span>
+          <span class="project-tag">AWS</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+ <script src="script.js"></script>
+</body>
+</html>
